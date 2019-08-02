@@ -35,7 +35,8 @@ Mỗi Pet là một folder:
 
 ### Tổ chức file json dữ liệu createjs:
 Mỗi loại pet sẽ có một file json tương ứng
-json`[{
+```json
+[{
     "walk" :{"framerate": 20,
 "frames": [
     [0, 0, 174, 64, 0, 0, 0],
@@ -67,4 +68,5 @@ json`[{
     "119": { "frames": [3] }
 }}
   }
- ]`
+ ]
+```

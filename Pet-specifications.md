@@ -19,3 +19,52 @@ Dựa vào tỉ lệ sồ ngày tiết kiệm so với số ngày mục tiêu
 * 50%
 * 70%
 * 100%
+
+## Tổ chức lưu trữ dữ liệu chơi
+
+### SpriteSheet của từng Pet:
+Mỗi Pet là một folder:
+  * Chứa các folder của từng pet. VD:
+    pets/
+       ---->/yeti
+          ---->/yeti_yellow
+          ---->/yeti_red
+       ---->/wolf
+          ---->/tiny
+          ---->/medium
+
+### Tổ chức file json dữ liệu createjs:
+Mỗi loại pet sẽ có một file json tương ứng
+`[{
+    "walk" :{"framerate": 20,
+"frames": [
+    [0, 0, 174, 64, 0, 0, 0],
+    [174, 0, 172, 63, 0, 0, 0],
+    [346, 0, 170, 63, 0, 0, 0],
+    [516, 0, 170, 63, 0, 0, 0]
+],
+
+"animations": {
+    "116": { "frames": [0] },
+    "117": { "frames": [1] },
+    "118": { "frames": [2] },
+    "119": { "frames": [3] }
+}}
+  },
+  {
+    "walk" :{"framerate": 20,
+"frames": [
+    [0, 0, 174, 64, 0, 0, 0],
+    [174, 0, 172, 63, 0, 0, 0],
+    [346, 0, 170, 63, 0, 0, 0],
+    [516, 0, 170, 63, 0, 0, 0]
+],
+
+"animations": {
+    "116": { "frames": [0] },
+    "117": { "frames": [1] },
+    "118": { "frames": [2] },
+    "119": { "frames": [3] }
+}}
+  }
+ ]`

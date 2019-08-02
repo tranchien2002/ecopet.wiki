@@ -25,24 +25,21 @@ Dựa vào tỉ lệ sồ ngày tiết kiệm so với số ngày mục tiêu
 ### SpriteSheet của từng Pet:
 Mỗi Pet là một folder:
   * Chứa các folder của từng pet. VD:
+
     pets/
-       ---->/yeti
-
-          ---->/yeti_yellow
-
-          ---->/yeti_red
-
-       ---->/wolf
-
-          ---->/tiny
-
-          ---->/medium
+>        ---->/yeti
+>           ---->/yeti_yellow
+>           ---->/yeti_red
+>        ---->/wolf
+>           ---->/tiny
+>           ---->/medium
 
 ### Tổ chức file json dữ liệu createjs:
 Mỗi loại pet sẽ có một file json tương ứng:
 
-Một mảng json các phần tử là từng loại pet theo màu sắc hoặc hình dạng (yeti hồng, trắng, vàng) 
---> Trong mỗi phần tử lưu các animation tưởng ứng (đi, chạy, ngồi) 
+> Một mảng json các phần tử là từng loại pet theo màu sắc hoặc hình dạng (yeti hồng, trắng, vàng) 
+
+> Trong mỗi phần tử lưu các animation tưởng ứng (đi, chạy, ngồi) 
 
 
 ```json

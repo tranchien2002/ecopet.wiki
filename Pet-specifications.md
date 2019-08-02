@@ -39,7 +39,11 @@ Mỗi Pet là một folder:
           ---->/medium
 
 ### Tổ chức file json dữ liệu createjs:
-Mỗi loại pet sẽ có một file json tương ứng
+Mỗi loại pet sẽ có một file json tương ứng:
+
+Một mảng json các phần tử là từng loại pet theo màu sắc hoặc hình dạng (yeti hồng, trắng, vàng) --> Trong mỗi phần tử lưu các animation tưởng ứng (đi, chạy, ngồi) 
+
+
 ```json
 [{
     "walk" :{
